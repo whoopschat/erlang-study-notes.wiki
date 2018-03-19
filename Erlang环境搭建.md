@@ -1,4 +1,3 @@
-# Erlang环境搭建
 Based on `CentOS_7.0_X64`
 
 ### 环境依赖
