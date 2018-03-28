@@ -24,7 +24,7 @@ make && make install
 ```
 ### 创建链接
 ```
-ln -s /usr/local/erlang/bin/erl /usr/local/bin/erl
+ln -s /usr/local/erlang/bin/* /usr/local/bin/
 ```
 ### 测试
 ```
